@@ -21,9 +21,7 @@ SYNC_Clock/
   SYNC_Clock.auf2
   README.md
   LICENSE
-  THIRD_PARTY_NOTICES.md
-  ThirdParty/
-    LICENSE.AviUtl2-SDK.txt
+  COMPONENT_NOTICES.md
 ```
 
 カタログは解凍した `SYNC_Clock` フォルダーをプラグインフォルダーへまとめてコピーします。アンインストールは同じフォルダーを削除する1工程です。公開時は実際の公開日とカタログの `release_date` を照合し、該当するタグのリリースに ZIP を添付します。

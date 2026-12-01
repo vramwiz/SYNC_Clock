@@ -107,11 +107,10 @@ try {
         $pluginName = $tempPlugin
         'README.md' = $tempReadme
         'LICENSE' = Join-Path $projectDir 'LICENSE'
-        'THIRD_PARTY_NOTICES.md' = $tempNotices
-        'ThirdParty/LICENSE.AviUtl2-SDK.txt' = Join-Path $projectDir 'ThirdParty\LICENSE.AviUtl2-SDK.txt'
+        'COMPONENT_NOTICES.md' = $tempNotices
     }
     # 開発用と配布用で同じライセンス配置を使用する。
-    $notices = [IO.File]::ReadAllText((Join-Path $projectDir 'THIRD_PARTY_NOTICES.md'))
+    $notices = [IO.File]::ReadAllText((Join-Path $projectDir 'COMPONENT_NOTICES.md'))
     [IO.File]::WriteAllText($tempNotices, $notices, [Text.UTF8Encoding]::new($false))
     # ZIPに入らない開発資料へのリンクは公開リポジトリを参照する。
     $readme = [IO.File]::ReadAllText((Join-Path $projectDir 'README.md'))
